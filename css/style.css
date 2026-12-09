@@ -1,0 +1,142 @@
+
+/* =========================
+   1. Global Settings
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f3f5;
+    color: #222222;
+    min-height: 100vh;
+}
+
+
+/* =========================
+   2. App Container
+========================= */
+
+.app-container {
+    width: 100%;
+    max-width: 480px;
+    min-height: 100vh;
+    margin: 0 auto;
+    padding: 24px 20px;
+    background-color: #ffffff;
+}
+
+
+/* =========================
+   3. Header
+========================= */
+
+.app-header {
+    text-align: center;
+    padding: 20px 0;
+    margin-bottom: 40px;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.app-header h1 {
+    font-size: 22px;
+    font-weight: 700;
+}
+
+
+/* =========================
+   4. Page Sections
+========================= */
+
+.page {
+    display: none;
+    text-align: center;
+}
+
+.page.active {
+    display: block;
+}
+
+.page h2 {
+    font-size: 26px;
+    margin-bottom: 12px;
+}
+
+.page p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #666666;
+    margin-bottom: 30px;
+}
+
+
+/* =========================
+   5. Button Container
+========================= */
+
+.button-container {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-top: 30px;
+}
+
+
+/* =========================
+   6. Buttons
+========================= */
+
+.app-button {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    background-color: #3390ec;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.app-button:hover {
+    background-color: #287fcf;
+}
+
+.app-button:active {
+    transform: scale(0.98);
+}
+
+
+/* =========================
+   7. Exit Button
+========================= */
+
+.exit-button {
+    background-color: #e74c3c;
+}
+
+.exit-button:hover {
+    background-color: #cf3e30;
+}
+
+
+/* =========================
+   8. Responsive Design
+========================= */
+
+@media (max-width: 480px) {
+
+    .app-container {
+        padding: 20px 16px;
+    }
+
+    .app-header {
+        margin-bottom: 35px;
+    }
+
+}
